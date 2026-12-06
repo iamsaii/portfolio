@@ -24,7 +24,7 @@ const Footer = () => {
             Back to top ↑
           </a>
           <a
-            href="https://github.com/iamsaii/sai-gopal-folio"
+            href="https://github.com/iamsaii/portfolio"
             target="_blank"
             rel="noreferrer"
             className="link"
