@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Minimal single-page portfolio: Vite + React 18 + TypeScript + Tailwind 3. No backend, no tests, no component library.
+Minimal single-page portfolio: Vite + React 19 + TypeScript + Tailwind 4. No backend, no tests, no component library.
 
 ## Commands
 

@@ -1,6 +1,55 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@theme inline {
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--border));
+  --color-ring: hsl(var(--link));
+  --color-background: hsl(var(--bg));
+  --color-foreground: hsl(var(--text));
+  --color-surface: hsl(var(--surface));
+  --color-link: hsl(var(--link));
+  --color-link-tint: var(--link-tint);
+  --color-warm: hsl(var(--warm));
+  --color-primary: hsl(var(--text));
+  --color-primary-foreground: hsl(var(--bg));
+  --color-secondary: hsl(var(--surface));
+  --color-secondary-foreground: hsl(var(--text));
+  --color-muted: hsl(var(--surface));
+  --color-muted-foreground: hsl(var(--muted));
+  --color-accent: hsl(var(--surface));
+  --color-accent-foreground: hsl(var(--text));
+  --color-destructive: hsl(var(--warm));
+  --color-destructive-foreground: hsl(var(--bg));
+  --color-card: hsl(var(--bg));
+  --color-card-foreground: hsl(var(--text));
+  --color-popover: hsl(var(--bg));
+  --color-popover-foreground: hsl(var(--text));
+
+  --radius-lg: var(--radius);
+  --radius-md: var(--radius);
+  --radius-sm: var(--radius);
+}
+
+@theme {
+  --font-sans: "Inter Variable", Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --text-hero: clamp(2.5rem, 7vw, 4rem);
+  --text-hero--line-height: 1.05;
+  --text-hero--letter-spacing: -0.03em;
+
+  --text-h2: 2.5rem;
+  --text-h2--line-height: 1.1;
+  --text-h2--letter-spacing: -0.03em;
+
+  --text-h3: 1.75rem;
+  --text-h3--line-height: 1.2;
+  --text-h3--letter-spacing: -0.02em;
+
+  --text-h4: 1.25rem;
+  --text-h4--line-height: 1.3;
+  --text-h4--letter-spacing: -0.01em;
+}
 
 @layer base {
   :root {
